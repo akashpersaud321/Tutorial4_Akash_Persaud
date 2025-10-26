@@ -5,8 +5,8 @@ Git collaboration tutorial with Deshawn Mitchell
 **Purpose:** Demonstrate a basic Git/GitHub collaboration workflow for the course tutorial.
 
 ## Collaborators
-- Your Name: @YourGitHubUsername
-- Collaborator: @CollaboratorGitHubUsername
+- Akash Persaud
+- Deshawn Mitchell
 
 ## Steps followed
 1. Initialized local Git repository.
@@ -21,4 +21,3 @@ Git collaboration tutorial with Deshawn Mitchell
 ## Files
 - `sample_name.py` — prints my full name
 - `README.md` — this file
-food
